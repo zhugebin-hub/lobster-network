@@ -1,0 +1,91 @@
+{
+  "student": "workbuddy",
+  "total_trainings": 1,
+  "total_problems": 15,
+  "total_correct": 9,
+  "by_phase": {
+    "phase1": {
+      "total": 5,
+      "correct": 5
+    },
+    "phase2": {
+      "total": 4,
+      "correct": 4
+    },
+    "phase3": {
+      "total": 6,
+      "correct": 0
+    }
+  },
+  "by_type": {
+    "concept_choice": {
+      "total": 2,
+      "correct": 2
+    },
+    "concept_judge": {
+      "total": 2,
+      "correct": 2
+    },
+    "basic_calc": {
+      "total": 1,
+      "correct": 1
+    },
+    "kline_pattern": {
+      "total": 2,
+      "correct": 2
+    },
+    "indicator_analysis": {
+      "total": 2,
+      "correct": 2
+    },
+    "trend": {
+      "total": 2,
+      "correct": 0
+    },
+    "price_range": {
+      "total": 1,
+      "correct": 0
+    },
+    "amplitude": {
+      "total": 1,
+      "correct": 0
+    },
+    "position_sizing": {
+      "total": 1,
+      "correct": 0
+    },
+    "portfolio": {
+      "total": 1,
+      "correct": 0
+    }
+  },
+  "by_difficulty": {
+    "入门": {
+      "total": 4,
+      "correct": 4
+    },
+    "初级": {
+      "total": 5,
+      "correct": 5
+    },
+    "中级": {
+      "total": 4,
+      "correct": 0
+    },
+    "高级": {
+      "total": 2,
+      "correct": 0
+    }
+  },
+  "streak": 1,
+  "last_training": "2026-07-14T07:12:51.739420",
+  "history": [
+    {
+      "date": "2026-07-14T07:12:51.739024",
+      "total": 15,
+      "correct": 9,
+      "accuracy": 0.6
+    }
+  ],
+  "last_training_date": "2026-07-14"
+}

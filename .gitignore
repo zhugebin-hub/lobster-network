@@ -1,0 +1,67 @@
+# Node modules
+node_modules/
+ppt-opening/node_modules/
+package-lock.json
+
+# Reports
+reports/
+
+# Research data
+research/simulation/results/
+research/simulation/__pycache__
+research/data_collection/*.db
+
+# Generated PDFs and zips
+*.pdf
+*.zip
+*.pptx
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.env
+
+# 轮询器状态文件
+.poller_state_*.json
+poller_*.log
+
+# 临时结果
+results/*/match_*.json
+
+# ===== 申报书相关文件（不推送到GitHub） =====
+docs/新药创制*.docx
+docs/申报书*.docx
+docs/*申报指南*
+# ==========================================
+
+# ===== 隐私、个人资料与运行时数据（禁止入库） =====
+.shared/
+lobster-data/
+memory/
+node_modules/
+cc-protocol/cc-log.json
+mcp-relay-server/.token
+mcp-relay-server/relay.db
+docs/training_results/
+docs/daily_reports/
+docs/assessments/
+docs/training_status/
+*.token
+*.db
+*.log
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pdf
+*.zip
+*.pptx
+accounts.json
+signal-arena-api-key.txt
+signal-arena-config.json
+hermes-message.json
+hermes-config.yaml

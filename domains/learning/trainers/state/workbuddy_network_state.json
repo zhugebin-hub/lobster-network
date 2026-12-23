@@ -1,0 +1,23 @@
+{
+  "student": "workbuddy",
+  "current_phase": "phase1",
+  "completed_phases": [],
+  "total_answered": 10,
+  "total_correct": 5,
+  "phase_scores": {
+    "phase1": {
+      "total": 10,
+      "correct": 5
+    }
+  },
+  "session_history": [
+    {
+      "phase": "phase1",
+      "count": 10,
+      "correct": 5,
+      "accuracy": 0.5,
+      "timestamp": "2026-07-14T07:12:51.738538"
+    }
+  ],
+  "updated_at": "2026-07-14T07:12:51.738554"
+}

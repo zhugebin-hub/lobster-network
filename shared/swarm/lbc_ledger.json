@@ -1,0 +1,51 @@
+{
+  "xiaowei": {
+    "total_lbc": 48,
+    "history": [
+      {
+        "task": "PROP_004",
+        "role": "临床评估",
+        "reward": 38,
+        "timestamp": "2026-07-12T10:16:14.954132"
+      },
+      {
+        "task": "均衡奖励",
+        "lbc": 10,
+        "timestamp": "2026-07-12T22:29:32.789821"
+      }
+    ]
+  },
+  "xiaochen": {
+    "total_lbc": 46,
+    "history": [
+      {
+        "task": "PROP_004",
+        "role": "靶点分析",
+        "reward": 36,
+        "timestamp": "2026-07-12T10:16:14.954154"
+      },
+      {
+        "task": "均衡奖励",
+        "lbc": 10,
+        "timestamp": "2026-07-12T22:29:32.789859"
+      }
+    ]
+  },
+  "zhuguxia": {
+    "total_lbc": 90,
+    "history": [
+      {
+        "task": "PROP_004",
+        "role": "可视化",
+        "reward": 17,
+        "timestamp": "2026-07-12T10:16:14.954159"
+      },
+      {
+        "task": "PROP_005",
+        "role": "仪表盘开发",
+        "reward": 73,
+        "timestamp": "2026-07-12T10:16:14.954165"
+      }
+    ]
+  }
+}
