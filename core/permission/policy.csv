@@ -1,0 +1,44 @@
+# 小龙虾网络权限策略文件 v1.0
+# 格式: p, role, resource, action, condition
+# 条件: * (任意) | owner (所有者) | approved (需审批)
+
+# === 管理员 (Admin) ===
+p, admin, *, *, *
+p, admin, user, admin, *
+p, admin, config, admin, *
+
+# === 教练 (Coach) ===
+p, coach, node, read, *
+p, coach, node, write, approved
+p, coach, task, execute, *
+p, coach, task, write, *
+p, coach, file, read, *
+p, coach, file, write, approved
+p, coach, model, read, *
+p, coach, template, read, *
+
+# === 学员 (Student) ===
+p, student, node, read, *
+p, student, task, read, *
+p, student, task, execute, *
+p, student, file, read, *
+p, student, file, write, owner
+p, student, model, read, *
+
+# === 访客 (Guest) ===
+p, guest, node, read, *
+p, guest, task, read, *
+
+# === FDE (前线部署工程师) ===
+p, fde, node, admin, *
+p, fde, task, admin, *
+p, fde, file, admin, *
+p, fde, model, admin, *
+p, fde, template, admin, *
+p, fde, config, write, approved
+
+# === 角色继承 ===
+g, coach, admin
+g, assistant_b, coach
+g, student_a, student
+g, lanbo, student
